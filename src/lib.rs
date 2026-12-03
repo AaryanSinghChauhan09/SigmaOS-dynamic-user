@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-dynamic-user: dynamic user component model.
 //!
 //! Real implementation: users, events, validation, deterministic storage.
