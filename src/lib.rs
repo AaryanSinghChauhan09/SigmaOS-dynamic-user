@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-dynamic-user — user account lifecycle management.
 //!
 //! Parses /etc/passwd, /etc/group, /etc/shadow formats and wraps
