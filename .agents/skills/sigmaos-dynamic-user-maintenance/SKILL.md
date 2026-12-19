@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dynamic-user-maintenance
-description: Maintain SigmaOS-dynamic-user (system): dynamic user
+description: "Maintain SigmaOS-dynamic-user (system): dynamic user"
 ---
 
 # SigmaOS-dynamic-user Maintenance & Parity Skill
