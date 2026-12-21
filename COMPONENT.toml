@@ -7,7 +7,7 @@ description = "user account lifecycle management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-dynamic-user"]
 depends_on = []
 
 [maturity]
