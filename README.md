@@ -1,6 +1,6 @@
 # SigmaOS-dynamic-user
 
-- **Description:** dynamic user
+- **Description:** SigmaOS-dynamic-user — User Management component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~348 non-empty LOC
 - **Tests:** `tests/` present
