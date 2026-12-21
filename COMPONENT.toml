@@ -3,7 +3,7 @@ name = "SigmaOS-dynamic-user"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-dynamic-user — User Management component for SigmaOS."
+description = "user account lifecycle management"
 upstream = []
 
 [contract]
