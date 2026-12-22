@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** dynamic user
+- **Description:** user account lifecycle management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-dynamic-user` · Version `0.1.0` · Kind `user_management` · Category `User Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
