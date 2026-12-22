@@ -4,7 +4,7 @@ dynamic user
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-dynamic-user`
 - **Maturity:** Implemented
 - **Language:** rust
 
