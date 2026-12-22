@@ -3,7 +3,7 @@ name = "SigmaOS-dynamic-user"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS dynamic-user component - user_management"
+description = "user account lifecycle management"
 
 [lib]
 name = "dynamic_user"
